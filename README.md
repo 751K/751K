@@ -1,5 +1,5 @@
 <p align="center">
-  <samp>Hi, I'm <b>Kong</b> · Electrical Engineering MSc student at TU/e · Netherlands</samp>
+  <samp>Hi, I'm <b>Kong</b> · Electrical Engineering student at TU/e · Netherlands</samp>
 </p>
 
 <p align="center">
